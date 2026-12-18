@@ -1,0 +1,32 @@
+
+{% extends 'menu/base.html' %}
+
+{% block title %}
+Place Your Order | My Cafe
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4 mx-auto" style="max-width: 600px;">
+
+    <h2 class="text-center mb-4">Place Your Order</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="btn btn-success">
+            Place Order
+        </button>
+
+        <a href="{% url 'menu-page' %}" class="btn btn-secondary">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}

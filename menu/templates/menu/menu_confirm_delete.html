@@ -1,0 +1,34 @@
+
+{% extends 'menu/base.html' %}
+
+{% block title %}
+Delete Food Item | My Cafe
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4 mx-auto text-center"
+     style="max-width: 500px;">
+
+    <h2 class="text-danger mb-3">Delete Food Item</h2>
+
+    <p>
+        Are you sure you want to delete
+        <strong>{{ item.item_name }}</strong>?
+    </p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" class="btn btn-danger">
+            Yes, Delete
+        </button>
+
+        <a href="/menu-page/" class="btn btn-secondary">
+            Cancel
+        </a>
+    </form>
+
+</div>
+
+{% endblock %}

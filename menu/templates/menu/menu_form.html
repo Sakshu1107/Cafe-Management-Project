@@ -1,0 +1,32 @@
+
+{% extends 'menu/base.html' %}
+
+{% block title %}
+Add Food Item | My Cafe
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4 mx-auto" style="max-width: 600px;">
+
+    <h2 class="text-center mb-4">Add Food Item</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="btn btn-success">
+            Save Food Item
+        </button>
+
+        <a href="/menu-page/" class="btn btn-secondary">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}

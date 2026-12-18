@@ -1,0 +1,31 @@
+
+{% extends 'menu/base.html' %}
+
+{% block title %}
+Order Successful | My Cafe
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-5 mx-auto text-center"
+     style="max-width: 600px;">
+
+    <h1 class="text-success mb-3">
+        Order Placed Successfully!
+    </h1>
+
+    <p class="lead">
+        Thank you for ordering with My Cafe.
+    </p>
+
+    <p>
+        Your order has been saved successfully.
+    </p>
+
+    <a href="{% url 'menu-page' %}" class="btn btn-dark mt-3">
+        Back to Menu
+    </a>
+
+</div>
+
+{% endblock %}
